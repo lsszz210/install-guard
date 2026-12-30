@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Reports produced by runs
+Install Safety Report.md
+Install Safety Diff Report.md
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/

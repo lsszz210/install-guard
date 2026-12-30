@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "install-guard",
+  "displayName": "Install Guard",
+  "version": "1.0.0",
+  "description": "Offline pre-install supply-chain audit for npm and Python projects: lifecycle scripts, .npmrc registries, lockfile resolved URLs, Python requirements, typosquat names, and CI install hygiene — 48 rule IDs, Install Safety Score, CLEAR / REVIEW / BLOCK verdict.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Audit this repository's dependency install surface with Install Guard and write Install Safety Report.md.",
+    "이 프로젝트 npm install 하기 전에 공급망 위험 점검해줘. postinstall 스크립트랑 .npmrc, lockfile 확인해줘.",
+    "Is the package name lodahs a typosquat? Check it with Install Guard package-check."
+  ],
+  "author": {
+    "name": "Human API Lab",
+    "url": "https://github.com/lsszz210"
+  },
+  "homepage": "https://github.com/lsszz210/install-guard#readme",
+  "repository": "https://github.com/lsszz210/install-guard",
+  "license": "MIT",
+  "keywords": [
+    "supply-chain",
+    "npm",
+    "pypi",
+    "typosquat",
+    "postinstall",
+    "lockfile",
+    "antigravity-plugin",
+    "gemini-cli-extension"
+  ]
+}

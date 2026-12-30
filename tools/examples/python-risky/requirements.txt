@@ -1,0 +1,7 @@
+--extra-index-url https://pypi.example.com/simple
+--trusted-host pypi.example.com
+requests==2.32.3
+reqeusts==2.31.0
+numpy>=1.26
+git+https://github.com/example-org/helper.git@main
+python_dateutil==2.9.0

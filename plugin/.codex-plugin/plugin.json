@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "install-guard",
+  "version": "1.0.0",
+  "description": "Offline pre-install supply-chain audit for npm and Python projects: lifecycle scripts, .npmrc registries, lockfile resolved URLs, Python requirements, typosquat names, and CI install hygiene — 48 rule IDs, Install Safety Score, CLEAR / REVIEW / BLOCK verdict.",
+  "author": {
+    "name": "Human API Lab",
+    "url": "https://github.com/lsszz210"
+  },
+  "homepage": "https://github.com/lsszz210/install-guard#readme",
+  "repository": "https://github.com/lsszz210/install-guard",
+  "license": "MIT",
+  "keywords": [
+    "supply-chain",
+    "npm",
+    "pypi",
+    "typosquat",
+    "postinstall",
+    "lockfile",
+    "developer-tools",
+    "codex-skill"
+  ],
+  "skills": "./skills/"
+}

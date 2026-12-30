@@ -1,0 +1,25 @@
+{
+  "name": "human-api-lab",
+  "owner": {
+    "name": "Human API Lab"
+  },
+  "description": "Official plugins from Human API Lab. Install Guard audits a repository's dependency install surface for supply-chain risk before you run npm install or pip install.",
+  "plugins": [
+    {
+      "name": "install-guard",
+      "source": "./plugin",
+      "displayName": "Install Guard",
+      "description": "Offline pre-install supply-chain audit for npm and Python projects: lifecycle scripts, .npmrc registries and tokens, lockfile resolved URLs and install scripts, typosquat names, and CI install hygiene.",
+      "category": "security",
+      "tags": [
+        "supply-chain",
+        "npm",
+        "pypi",
+        "typosquat",
+        "postinstall",
+        "security"
+      ],
+      "defaultEnabled": true
+    }
+  ]
+}

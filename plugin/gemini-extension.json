@@ -1,0 +1,6 @@
+{
+  "name": "install-guard",
+  "version": "1.0.0",
+  "description": "Offline pre-install supply-chain audit for npm and Python projects: lifecycle scripts, .npmrc registries, lockfile resolved URLs, Python requirements, typosquat names, and CI install hygiene — 48 rule IDs, Install Safety Score, CLEAR / REVIEW / BLOCK verdict.",
+  "contextFileName": "rules/GEMINI.md"
+}

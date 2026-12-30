@@ -1,0 +1,31 @@
+{
+  "name": "install-guard",
+  "displayName": "Install Guard",
+  "version": "1.0.0",
+  "description": "Offline pre-install supply-chain audit for npm and Python projects: package.json lifecycle scripts, .npmrc registries and tokens, lockfile resolved URLs and install scripts, Python requirements, typosquatted package names, and CI install hygiene — with 48 rule IDs, an Install Safety Score and a CLEAR / REVIEW / BLOCK verdict.",
+  "author": {
+    "name": "Human API Lab"
+  },
+  "homepage": "https://github.com/lsszz210/install-guard",
+  "repository": "https://github.com/lsszz210/install-guard",
+  "license": "MIT",
+  "keywords": [
+    "supply-chain",
+    "npm",
+    "pypi",
+    "typosquat",
+    "postinstall",
+    "lockfile",
+    "security",
+    "agent-skills"
+  ],
+  "defaultEnabled": true,
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://github.com/lsszz210/install-guard/blob/main/plugin/PRIVACY.md",
+  "documentationUrl": "https://github.com/lsszz210/install-guard#readme",
+  "supportUrl": "https://github.com/lsszz210/install-guard/issues",
+  "metadata": {
+    "publisher": "Human API Lab",
+    "author": "Sangseon Lee"
+  }
+}
